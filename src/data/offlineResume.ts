@@ -4,7 +4,7 @@ export const offlineResume = {
   resume_title: "Private Resume",
   resume_content: {
     name: "VIONA Z. A. KALEB",
-    headline: "Software Engineer | B.CS | Mentor",
+    headline: "Software Engineer | M.CS | Mentor",
     location: "Jakarta, Indonesia",
     email: "vionakaleb@gmail.com",
     website: "viona-kaleb.com",
