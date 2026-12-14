@@ -4,7 +4,7 @@ export const offlineResume = {
   resume_title: "Private Resume",
   resume_content: {
     name: "VIONA Z. A. KALEB",
-    headline: "Senior Software Engineer | M.SC | Mentor",
+    headline: "Software Engineer | B.CS | Mentor",
     location: "Jakarta, Indonesia",
     email: "vionakaleb@gmail.com",
     website: "viona-kaleb.com",
@@ -20,7 +20,7 @@ export const offlineResume = {
         bullets: [
           "Built features for Smart Branch by Mandiri, a digital branch platform deployed in 2,000 Bank Mandiri branches with 38,000 general banking staff and 18 million accounts nationwide, reducing 85% fraud.",
           "Delivered banking workflows that fulfilled strict security, compliance and audit standards in collaboration with product, backend and QA teams.",
-          "Stack: Angular, React, Typescript, RxJs, NgRx, Kibana, Java SpringBoot",
+          "Stack: Angular, React, Typescript, RxJs, NgRx, Kibana",
         ],
       },
       {
@@ -68,14 +68,14 @@ export const offlineResume = {
     ],
     education: [
       {
-        title: "Master of Science in IT (MSIT), Computer Science",
+        title: "Master of Computer Science (M.CS)",
         org: "President University",
         location: "Cikarang, Indonesia",
         dates: "2022",
         bullets: [""],
       },
       {
-        title: "Bachelor of Science in IT (BSIT), Computer Science",
+        title: "Bachelor of Computer Science (B.CS)",
         org: "President University",
         location: "Cikarang, Indonesia",
         dates: "2014",
@@ -129,7 +129,7 @@ export const offlineResume = {
     achievements: [
       {
         title: "Very Satisfactory Graduate",
-        org: "Master of Science - President University",
+        org: "Master of Computer Science - President University",
         location: "",
         dates: "2026",
         bullets: [""],
