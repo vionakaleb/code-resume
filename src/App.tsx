@@ -107,7 +107,7 @@ export default function App() {
         ]);
         if (cancelled) return;
         const content = result?.content || result;
-        setState({ status: "ready", data: content, error: null });
+        setState({ status: "ready", data: offlineResume, error: null }); // Temporarily sets to offline
       } catch {
         if (cancelled) return;
         setState({ status: "ready", data: offlineResume, error: null });
