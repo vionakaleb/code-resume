@@ -109,7 +109,7 @@ export function AboutSection({
                 <span className="code-highlight">
                   {getYearExperience(main.startedWorking)} years
                 </span>{" "}
-                shipping scalable products. Master's in CS, and a mentor. Loves writing and exploring new tech.
+                shipping scalable products. Master's in CS, and a mentor. Loves exploring new tech ⚙️
               </p>
               <div
                 dangerouslySetInnerHTML={{
