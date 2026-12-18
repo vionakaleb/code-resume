@@ -4,7 +4,7 @@ export const offlineResume = {
   resume_title: "Private Resume",
   resume_content: {
     name: "VIONA Z. A. KALEB",
-    headline: "Software Engineer | M.CS | Mentor",
+    headline: "Software Engineer | MSIT | Mentor",
     location: "Jakarta, Indonesia",
     email: "vionakaleb@gmail.com",
     website: "viona-kaleb.com",
@@ -15,7 +15,7 @@ export const offlineResume = {
       {
         title: "Software Engineer",
         org: "PT Bank Mandiri Tbk",
-        location: "Jakarta, Indonesia",
+        location: "Onsite - Jakarta, Indonesia",
         dates: "Nov 2023 - Present",
         bullets: [
           "Built features for Smart Branch by Mandiri, a digital branch platform deployed in 2,000 Bank Mandiri branches with 38,000 general banking staff and 18 million accounts nationwide, reducing 85% fraud.",
@@ -26,7 +26,7 @@ export const offlineResume = {
       {
         title: "Software Engineer",
         org: "Hypestacks Ltd",
-        location: "London, United Kingdom",
+        location: "Remote - United Kingdom",
         dates: "Jan 2023 - Dec 2023",
         bullets: [
           "Architected and built the frontend stack from scratch for YourPropFirm, a B2B real-time trading analytics platform with USD124M+ revenues, serving 1.2M+ trading accounts and 65+ propfirm clients globally.",
@@ -37,7 +37,7 @@ export const offlineResume = {
       {
         title: "Frontend Engineer",
         org: "SuperApp (YC W18)",
-        location: "Jakarta, Indonesia",
+        location: "Onsite - Jakarta, Indonesia",
         dates: "Jan 2021 - Jan 2023",
         bullets: [
           "Owned full frontend delivery across multiple product lines for a social commerce and hyper-local supply chain platform serving Indonesia's retail ecosystem.",
@@ -48,7 +48,7 @@ export const offlineResume = {
       {
         title: "Frontend Engineer",
         org: "Adactive Asia Pte Ltd",
-        location: "Singapore",
+        location: "Remote - Singapore",
         dates: "Jan 2020 - Jan 2021",
         bullets: [
           "Deployed 3D way-finding systems to major Singapore landmarks including the Supreme Court, Republic Plaza, Woods Square, serving thousands of visitors in high-traffic government and commercial buildings.",
@@ -58,7 +58,7 @@ export const offlineResume = {
       {
         title: "Frontend Engineer",
         org: "Yamisok Platform Indonesia",
-        location: "Tangerang, Indonesia",
+        location: "Onsite - Tangerang, Indonesia",
         dates: "Jan 2018 - Jan 2020",
         bullets: [
           "Built Indonesia's first integrated e-sports community and tournament platform, connecting players with tournament organizers and sponsors. Supported partnerships with Tokopedia, JD.ID and Firstmedia.",
@@ -68,14 +68,14 @@ export const offlineResume = {
     ],
     education: [
       {
-        title: "Master of Computer Science (M.CS)",
+        title: "Master of Science in IT (MSIT)",
         org: "President University",
         location: "Cikarang, Indonesia",
         dates: "2022",
         bullets: [""],
       },
       {
-        title: "Bachelor of Computer Science (B.CS)",
+        title: "Bachelor of Science in Computing (BSC)",
         org: "President University",
         location: "Cikarang, Indonesia",
         dates: "2014",
@@ -129,7 +129,7 @@ export const offlineResume = {
     achievements: [
       {
         title: "Very Satisfactory Graduate",
-        org: "Master of Computer Science - President University",
+        org: "MSIT - President University",
         location: "",
         dates: "2026",
         bullets: [""],
