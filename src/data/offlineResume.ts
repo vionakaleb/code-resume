@@ -68,7 +68,7 @@ export const offlineResume = {
     ],
     education: [
       {
-        title: "Master of Science in IT (MSIT)",
+        title: "Master of Science in Information Technology (MSIT)",
         org: "President University",
         location: "Cikarang, Indonesia",
         dates: "2022",
