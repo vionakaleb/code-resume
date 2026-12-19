@@ -265,7 +265,7 @@
   "education": [
     {
       "school": "President University",
-      "degree": "Master of Science in IT (MSIT)",
+      "degree": "Master of Science in Information Technology (MSIT)",
       "graduated": "2026",
       "description": "Machine Learning focus. Thesis on Temporal Convolutional Networks for karate movement classification, combining MoveNet Lightning pose estimation with a dual-head TCN.",
       "logo": "campus.png"
