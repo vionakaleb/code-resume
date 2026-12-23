@@ -280,10 +280,10 @@ function InfoView({
         onContactClick={onContactClick}
       />
       <AboutSection main={resume.main} resumeApi={resumeApi} />
-      <ProjectSection
+      {/* <ProjectSection
         projects={resume.projects.filter((p) => p.featured)}
         featured={true}
-      />
+      /> */}
       <ExperienceSection work={resume.work} resumeApi={resumeApi} />
       <EducationSection education={resume.education} resumeApi={resumeApi} />
       <PublicationsSection
