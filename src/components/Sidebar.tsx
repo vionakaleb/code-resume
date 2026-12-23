@@ -138,14 +138,14 @@ export function Sidebar({
         )}
       </div>
 
-      <div className="space-y-4 text-sm text-ink-secondary mb-8">
+     {/* <div className="space-y-4 text-sm text-ink-secondary mb-8">
         <InfoRow icon={false} text="Feat. Projects:" isTitle />
         {projects
           ?.filter((p) => p.featured)
           ?.map((p) => (
             <InfoRow icon={false} text={`➤ ${p.title}`} href={p.url} />
           ))}
-      </div>
+      </div> */}
 
       <div className="flex flex-col gap-1 mt-auto">
         {/* <button
