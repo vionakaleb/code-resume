@@ -10,7 +10,7 @@ export const offlineResume = {
     website: "viona-kaleb.com",
     linkedin: "linkedin.com/in/vionakaleb",
     summary:
-      "Currently digitizing Indonesia's largest state-owned bank. The system runs in 2,000 branches, serves 38,000 staffs, 18 million accounts nationwide and helping to cut fraud by 85%. Before that, I architected the frontend for a UK trading platform pulling USD 124M+ in revenue. Also shipped 3D way finding apps used by thousands of visitors in Singapore high-traffic buildings. I build open-source tools, writing tech articles, mentoring & speaking in workshop.",
+      "Digitizing Indonesia's largest state-owned bank, serving 40 million accounts nationwide, helping to cut fraud by 85%. Architected the frontend for a UK trading platform, pulling USD 124M+ in revenue. Shipped 3D wayfinding apps used by thousands of visitors in Singapore high-traffic buildings. Building open-source tools, writing tech articles & mentoring.",
     experience: [
       {
         title: "Software Engineer",
